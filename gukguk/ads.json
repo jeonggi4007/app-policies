@@ -1,0 +1,17 @@
+{
+  "enabled": false,
+  "ads": [
+    {
+      "id": "example-hanuiwon",
+      "name": "○○한의원",
+      "area": "남양주 덕소 · 덕소역 5분",
+      "tag": "우리 동네",
+      "logo": "🏥",
+      "phone": "031-000-0000",
+      "map": "https://naver.me/xxxxxxx",
+      "slots": ["home", "result", "done", "quick"],
+      "start": "2027-01-01",
+      "end": "2027-03-31"
+    }
+  ]
+}
