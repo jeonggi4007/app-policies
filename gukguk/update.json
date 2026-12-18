@@ -1,0 +1,7 @@
+{
+  "minBuild": 0,
+  "recommendBuild": 0,
+  "message": "더 편해진 꾹꾹이로 업데이트해 보세요.",
+  "forceMessage": "꾹꾹이를 계속 쓰려면 새 버전으로 업데이트해 주세요.",
+  "_help": "minBuild: 이 빌드 번호보다 낮으면 강제 업데이트 화면. recommendBuild: 이 번호보다 낮으면 '나중에'가 있는 안내. 0이면 끔. Play에 새 버전이 게시된 걸 확인한 뒤에 올릴 것."
+}
